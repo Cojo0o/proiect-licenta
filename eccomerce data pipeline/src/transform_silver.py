@@ -112,9 +112,9 @@ def transform_products(spark):
 def main():
     spark = get_spark_session()
     try:
-        '''transform_customers(spark)
+        transform_customers(spark)
         transform_orders(spark)
-        transform_order_items(spark)'''
+        transform_order_items(spark)
         transform_products(spark)
     except Exception as e:
         print(f"Eroare in pipeline-ul Silver: {e}")
